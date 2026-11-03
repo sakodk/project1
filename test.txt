@@ -1,3 +1,4 @@
 Hello Git
 Second line
 Testing git status
+File rename example
