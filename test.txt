@@ -3,3 +3,4 @@ Second line
 Testing git status
 File rename example
 branch
+Commit 2
