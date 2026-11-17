@@ -4,3 +4,4 @@ Testing git status
 File rename example
 branch
 Commit 2
+Commit 4
