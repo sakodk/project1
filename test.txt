@@ -6,3 +6,4 @@ branch
 Commit 2
 Commit 4
 Merge 2
+Merge 4
