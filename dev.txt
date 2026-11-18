@@ -1,3 +1,4 @@
 Hello develops guys.
 Good job.
 Commit 3
+Merge 3
