@@ -4,3 +4,4 @@ Commit 3
 Merge 3
 Merge 3
 Push example
+Local work before pull
